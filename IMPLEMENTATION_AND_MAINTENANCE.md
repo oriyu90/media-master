@@ -1308,7 +1308,7 @@ LenovoのPCモード/Productivity Modeのような、第三者向け検出APIを
 | `app/build.gradle.kts` | アプリID、バージョン、署名設定、依存関係 |
 | `README.md` | 利用・ビルド・公開の概要 |
 | `LICENSE` | MITライセンス |
-| `index.html` / `tokens.css` / `assets/site.css` | 紹介サイト。Cloudflare Pages([https://studio-rizi.pages.dev/projects/media-master/](https://studio-rizi.pages.dev/projects/media-master/))へデプロイ済み |
+| `index.html` / `tokens.css` / `assets/site.css` | 紹介サイト。Cloudflare Pages([https://yukiorita.pages.dev/projects/media-master/](https://yukiorita.pages.dev/projects/media-master/))へデプロイ済み |
 | `robots.txt` / `sitemap.xml` | 紹介サイトのSEO設定 |
 
 ## 開発・検証
